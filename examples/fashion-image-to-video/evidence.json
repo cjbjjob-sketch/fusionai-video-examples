@@ -1,0 +1,17 @@
+{
+  "kind": "historical-paid-open-api-test",
+  "testedAt": "2026-12-03",
+  "apiBase": "https://www.fusionai.tv",
+  "modelId": "video-wan3-video",
+  "requestFile": "request.json",
+  "received": {"status": "completed", "durationSeconds": 5, "width": 720, "height": 1280},
+  "media": {
+    "input": "https://www.fusionai.tv/tutorial-media/seedance-fashion/green-linen-dress-first-frame.webp",
+    "poster": "https://www.fusionai.tv/tutorial-media/seo-20261203/fashion-api-poster.webp",
+    "video": "https://www.fusionai.tv/tutorial-media/seo-20261203/fashion-api-result.mp4"
+  },
+  "tutorial": "https://www.fusionai.tv/learn/video/image-to-video-api-fashion-tutorial",
+  "checks": ["Prior full browser playback and metadata review completed", "Six-frame contact sheet reviewed again on 2026-12-05", "Small pose and hand movement; consistent framing and green dress silhouette in sampled frames"],
+  "limits": ["This repository was written after the historical run; the new CLI did not produce this clip", "AI-generated reference and output, not a customer testimonial or a real garment fit measurement", "The 1K request label is not a measured 1080p claim: received dimensions were 720 by 1280", "Frame samples do not prove pixel-level identity in every frame; review a new output in full", "Current availability, capabilities and prices must be checked through authenticated /v1/models"],
+  "rights": "Media is linked from FusionAI; MIT covers repository code and documentation, not redistribution of linked media or trademarks."
+}

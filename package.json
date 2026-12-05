@@ -1,0 +1,10 @@
+{
+  "name": "fusionai-video-examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable FusionAI image-to-video API examples with resumable task polling and a real fashion case",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "check": "node scripts/check-content.mjs", "cli": "node scripts/fusionai-video.mjs" },
+  "license": "MIT"
+}

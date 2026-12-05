@@ -1,0 +1,10 @@
+{
+  "model": "video-wan3-video",
+  "mode": "image_to_video",
+  "seconds": 5,
+  "quality": "1K",
+  "aspect_ratio": "9:16",
+  "audio": false,
+  "reference_images": ["https://www.fusionai.tv/tutorial-media/seedance-fashion/green-linen-dress-first-frame.webp"],
+  "prompt": "One continuous five-second fashion catalog shot using this exact first frame. The adult woman makes a small, relaxed weight shift and gently moves one hand beside her hip. Keep her face, hair and the same forest-green dress unchanged: square neckline, wide straps, narrow matching belt, rectangular buckle and skirt length. Restrained natural fabric motion. Camera locked on a tripod, full garment remains in frame, stable studio lighting. No scene cuts, dramatic camera moves, added accessories, captions, logos, speech or music."
+}
